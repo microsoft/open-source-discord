@@ -50,10 +50,11 @@ The stage channel for live sessions including Open Chat and [Talking Postgres](h
 
 ## Upcoming Events
 
-- November 3, 2026 @ 10:00am PT: [Talking Postgres: How I got started in Postgres with Magnus Hagander (E45)](https://discord.com/events/723347736853741589/1559688243010740285)
 
 ## Past Events
 
+- December 7, 2026: [Talking Postgres: An app dev's unexpected journey to PM in Postgres with Jonathan Katz (E46)](https://talkingpostgres.com/episodes/an-app-devs-unexpected-journey-to-pm-in-postgres-with-jonathan-katz)
+- November 3, 2026: [Talking Postgres: How I got started in Postgres with Magnus Hagander (E45)](https://talkingpostgres.com/episodes/how-i-got-started-in-postgres-with-magnus-hagander)
 - October 14, 2026: [Talking Postgres: From Oracle DBA to Postgres contributor with Karen Jex (E44)](https://talkingpostgres.com/episodes/from-oracle-dba-to-postgres-contributor-with-karen-jex)
 - September 16, 2026: [Talking Postgres: 25 years of contributing to Postgres with Peter Eisentraut (E43)](https://talkingpostgres.com/episodes/25-years-of-contributing-to-postgres-with-peter-eisentraut)
 - August 12, 2026: [Talking Postgres: How AI is changing software development with Simon Willison (E42)](https://talkingpostgres.com/episodes/how-ai-is-changing-software-development-with-simon-willison)
